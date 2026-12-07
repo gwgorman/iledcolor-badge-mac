@@ -34,6 +34,29 @@ Long text is rendered as scrolling frames. The general 3×5 font supports A–Z 
 
 The original horizontal packing produced gibberish and is retained only as a debugging alternative. Greg visually confirmed the final animation, stationary name, scrolling phrase, rocket, and matching 4×7 labels, and approved this version as the keeper. Exact timing has not been measured; power-cycle persistence still needs confirmation. No original iOS app trace was captured. The implementation is an experimental interoperability tool, not a complete protocol specification.
 
+## SrIT networking keeper
+
+Approved on the physical badge by Greg on December 7, 2026. The thin-line
+SrIT roof/window/logo sits to the left of a stationary mixed-case **Greg**.
+Shorter SrIT letters leave more room for the roof and four-pane window.
+The next page preserves the approved two-line tagline exactly:
+**Smart Tech. Smart Living.** Pages slide upward, including the loop return.
+
+```sh
+python3 render_srit.py --out examples/srit-networking-keeper.json
+./badge-tool --upload examples/srit-networking-keeper.json
+```
+
+The saved keeper has 144 frames at requested 100 ms dwell: seven seconds for
+logo/name, five for the tagline, and two 1.2-second upward transitions,
+nominally 14.4 seconds per loop. Actual timing is unmeasured. Greg approved
+appearance and motion; power-cycle persistence is still untested. The source
+and exact frames are saved separately from the unchanged NASA keeper.
+
+`examples/srit-networking-keeper.sha256` records the approved asset checksum.
+The earlier networking variants remain available for comparison. Optional
+`--preview FILE.png` writes a two-page contact sheet without dependencies.
+
 ## Prompts for Max and other LLMs
 
 Copy a prompt into your assistant and provide this repository:

@@ -49,3 +49,12 @@ NASA graphic → Hi! I'm → Greg → Your Tour Guide → animated rocket → US
 Initial candidate wire framing and package layout: [set4npl/ledsign](https://github.com/set4npl/ledsign/blob/main/PROTOCOL.md), tested by its author on other models. Badge-specific packing and monochrome frame boundaries were established through local trials and visual feedback. No iOS app trace was captured. This does not establish that every app operation uses the same format.
 
 `evidence/` preserves sanitized operation traces; unrelated nearby advertisements were removed. Further work: measure timing, test persistent playlists/power cycling, handle cached-program reuse, broaden image/font/device support, and validate additional firmware.
+
+## Approved SrIT work profile — December 7, 2026
+
+The final shorter-letter/taller-roof thin-line logo and Greg share one page;
+Smart Tech. Smart Living. remains on two lines on the second. Both upward
+transitions and actual appearance were approved by Greg. This confirms the
+same column16/no-suffix transport for the work profile. Exact duration and
+power-cycle persistence are not newly verified. See render_srit.py and
+examples/srit-networking-keeper.json; its checksum preserves the exact asset.
